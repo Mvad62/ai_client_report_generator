@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Отчёт по диалогу с клиентом</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm;
+    }
+    body {
+      color: #1f2937;
+      font-family: "DejaVu Sans", "Segoe UI", sans-serif;
+      font-size: 11pt;
+      line-height: 1.45;
+    }
+    h1 {
+      margin: 0 0 6mm;
+      color: #16324f;
+      border-bottom: 2px solid #3b82f6;
+      padding-bottom: 4mm;
+    }
+    .meta {
+      color: #64748b;
+      margin-bottom: 8mm;
+      font-size: 9pt;
+    }
+    section {
+      margin: 5mm 0;
+      break-inside: avoid;
+    }
+    h2 {
+      margin: 0 0 2mm;
+      color: #1d4ed8;
+      font-size: 12pt;
+    }
+    .content {
+      padding: 4mm;
+      background: #f8fafc;
+      border-left: 3px solid #93c5fd;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>Отчёт по диалогу с клиентом</h1>
+  <div class="meta">Сформирован: {{ generated_at }}</div>
+
+  <section>
+    <h2>Клиент</h2>
+    <div class="content">{{ client_name }}</div>
+  </section>
+
+  <section>
+    <h2>Тема обращения</h2>
+    <div class="content">{{ topic }}</div>
+  </section>
+
+  <section>
+    <h2>Основная просьба</h2>
+    <div class="content">{{ main_request }}</div>
+  </section>
+
+  <section>
+    <h2>Настроение клиента</h2>
+    <div class="content">{{ mood }}</div>
+  </section>
+
+  <section>
+    <h2>Следующие шаги</h2>
+    <div class="content">{{ next_steps }}</div>
+  </section>
+</body>
+</html>
